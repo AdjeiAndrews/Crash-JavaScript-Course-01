@@ -66,3 +66,59 @@ body {
   cursor: pointer;
   margin-top: -5px;
 }
+
+.flip-buttons {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.flip-buttons .flip-option {
+  margin-top: 10px;
+}
+
+.flip-option input[type="radio"] {
+  display: none;
+}
+
+.flip-option input[type="radio"] + label {
+  position: relative;
+  padding-left: 30px;
+  cursor: pointer;
+}
+
+.flip-option input[type="radio"] + label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: #ff69b4;
+  transition: background-color 0.3s ease;
+}
+
+.flip-option input[type="radio"]:checked + label::before {
+  background-color: ghostwhite;
+}
+
+.result {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.result img {
+  display: block;
+  position: relative;
+  max-width: calc(100% - 4vmin);
+  margin: auto;
+}
+
+.image-container {
+  display: none;
+}
